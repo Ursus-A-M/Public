@@ -1,29 +1,62 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Фильмография — The Beatles</title>
-<style>
-body{font:17px/1.55 Arial,sans-serif;color:#172135;margin:0;padding:2vw}
-main{background:rgba(255,255,255,.92);max-width:950px;margin:auto;padding:3vw}
-nav,footer,h1,center{text-align:center}
-a,h2{color:navy} h1,h2{font-family:Georgia,serif} h1{font-style:italic;color:darkslategrey}
-img,iframe{max-width:100%;border:0} iframe{display:block;margin:auto}
-footer{font-size:13px;border-top:1px solid navy;margin-top:32px;padding-top:12px}
-table{border-collapse:collapse}td,th{border:1px solid #8799aa;padding:8px}
-td img{width:130px;max-width:none}li{margin-bottom:6px}.people{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}figure{margin:0;width:200px}figure img{width:100%;height:220px;object-fit:cover}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фильмография — The Beatles</title>
+  <style>
+    body { margin: 0; padding: 2vw; color: #172135; font: 17px/1.55 Arial, sans-serif; }
+    main { max-width: 950px; margin: auto; padding: 24px 3vw; background: rgba(255,255,255,0.93); }
+    nav, h1, footer, .center { text-align: center; }
+    nav { line-height: 2; }
+    nav a { white-space: nowrap; }
+    a { color: navy; }
+    a:hover, a:focus { color: #932818; }
+    h1, h2 { font-family: Georgia, serif; }
+    h1 { color: darkslategray; font-size: clamp(24px, 4vw, 34px); }
+    h2 { color: navy; font-size: 23px; }
+    img, iframe { max-width: 100%; vertical-align: middle; }
+    iframe { display: block; border: 0; margin: 16px auto; }
+    li { margin-bottom: 6px; }
+    hr { margin: 28px auto 12px; border: 0; height: 1px; background: green; }
+    footer { line-height: 1.4; }
+    table { border-collapse: collapse; }
+    td, th { text-align: center; border: 1px solid #8799aa; padding: 8px; }
+    td img { width: 150px; max-width: none; }
+    td:last-child { min-width: 155px; }
+  </style>
 </head>
 <body bgcolor="LightBlue">
 <main>
-<nav style="font-family:Arial,sans-serif;color:darkslategrey"><a href="index.html">Главная</a> | <a href="Info.html">Общая информация</a> | <a href="History.html">История</a> | <a href="Disc.html">Дискография</a> | Фильмография | <a href="Links.html">Источники</a> | <a href="Shop.html">Заказать</a> | <a href="Contact.html">Контакты</a></nav>
-<h1>Фильмография</h1>
-<div style="overflow:auto"><table><tr><td>Год</td><td>Русское название</td><td>Оригинальное название</td><td>Афиша</td><td>Примечание</td></tr>
-<tr><td>1964</td><td>Вечер трудного дня</td><td>A Hard Day’s Night</td><td><img src="BEEF.jpg" alt="Афиша"></td><td>Культовая чёрно‑белая музыкальная комедия с The Beatles в главных ролях. Фильм показывает один хаотичный день из жизни группы на пике битломании: The Beatles едут в Лондон на телевыступление, а по пути попадают в череду нелепых ситуаций. Важную роль играет дедушка Пола (его играет Уилфрид Брамбелл) — он постоянно создаёт переполох и подчёркивает абсурдность суеты вокруг музыкантов.</td></tr>
-<tr><td>1965</td><td>На помощь!</td><td>Help!</td><td><img src="BBB.jpg" alt="Афиша"></td><td>Музыкальная комедия с The Beatles, режиссёр Ричард Лестер.</td></tr>
-<tr><td>1967</td><td>Волшебное таинственное путешествие</td><td>Magical Mystery Tour</td><td><img src="SS.jpg" alt="Афиша"></td><td>Телефильм The Beatles, задуманный как эксцентричное роуд‑муви в духе ливерпульских автобусных туров.</td></tr>
-<tr><td>1968</td><td>Жёлтая подводная лодка</td><td>Yellow Submarine</td><td><img src="NN.jpg" alt="Афиша"></td><td>Анимационный музыкальный фильм с The Beatles, режиссёр Джордж Даннинг.</td></tr>
-<tr><td>1970</td><td>Пусть будет так</td><td>Let It Be</td><td><a href="https://www.thebeatles.com/let-it-be-restored-2024"><img src="https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2022-08/LIB_Poster.jpg?itok=hlY7bnVD" alt="Let It Be"></a></td><td>Документальный фильм Майкла Линдси-Хогга о записи альбома и выступлении на крыше Apple Corps.</td></tr></table></div>
-<footer>© Медведев А.М. ЭФЦ331-1, 2026</footer>
-</main></body></html>
+  <nav style="font-family: Arial, sans-serif; color: darkslategray">
+      <a href="index.html">Главная</a> |
+      <a href="Info.html">Общая информация</a> |
+      <a href="History.html">История</a> |
+      <a href="Disc.html">Дискография</a> |
+      Фильмография |
+      <a href="Links.html">Источники</a> |
+      <a href="Shop.html">Заказать</a> |
+      <a href="Contact.html">Контакты</a>
+  </nav>
+
+  <h1 align="center"><em>Фильмография</em></h1>
+<div style="overflow:auto"><table border="1" align="center">
+    <tr><th>Год</th><th>Русское название</th><th>Оригинальное название</th><th>Афиша</th><th>Примечание</th></tr>
+
+    <tr><td>1964</td><td>Вечер трудного дня</td><td>A Hard Day’s Night</td><td><img src="BEEF.jpg" alt="Афиша"></td><td>Музыкальная комедия о поездке группы в Лондон на телешоу. Режиссёр Ричард Лестер.</td></tr>
+
+    <tr><td>1965</td><td>На помощь!</td><td>Help!</td><td><img src="BBB.jpg" alt="Афиша"></td><td>Музыкальная комедия с The Beatles, режиссёр Ричард Лестер.</td></tr>
+
+    <tr><td>1967</td><td>Волшебное таинственное путешествие</td><td>Magical Mystery Tour</td><td><img src="SS.jpg" alt="Афиша"></td><td>Телефильм The Beatles, задуманный как эксцентричное роуд‑муви в духе ливерпульских автобусных туров.</td></tr>
+
+    <tr><td>1968</td><td>Жёлтая подводная лодка</td><td>Yellow Submarine</td><td><img src="NN.jpg" alt="Афиша"></td><td>Анимационный музыкальный фильм с The Beatles, режиссёр Джордж Даннинг.</td></tr>
+
+    <tr><td>1970</td><td>Пусть будет так</td><td>Let It Be</td><td><a href="https://www.thebeatles.com/let-it-be-restored-2024"><img src="https://www.thebeatles.com/sites/default/files/styles/responsive_thumbnail_mobile/public/2022-08/LIB_Poster.jpg?itok=hlY7bnVD" alt="Let It Be"></a></td><td>Документальный фильм Майкла Линдси-Хогга о записи альбома и выступлении на крыше Apple Corps.</td></tr>
+  </table></div>
+  <hr align="center" width="50%" size="1" color="green">
+  <footer>
+    <font face="Arial" size="1">&copy; Все права защищены. А. М. Медведев, ЭФЦ331-1, 2026 г.</font>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,26 +1,55 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Главная — The Beatles</title>
-<style>
-body{font:17px/1.55 Arial,sans-serif;color:#172135;margin:0;padding:2vw}
-main{background:rgba(255,255,255,.92);max-width:950px;margin:auto;padding:3vw}
-nav,footer,h1,center{text-align:center}
-a,h2{color:navy} h1,h2{font-family:Georgia,serif} h1{font-style:italic;color:darkslategrey}
-img,iframe{max-width:100%;border:0} iframe{display:block;margin:auto}
-footer{font-size:13px;border-top:1px solid navy;margin-top:32px;padding-top:12px}
-table{border-collapse:collapse}td,th{border:1px solid #8799aa;padding:8px}
-td img{width:130px;max-width:none}li{margin-bottom:6px}.people{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}figure{margin:0;width:200px}figure img{width:100%;height:220px;object-fit:cover}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Beatles</title>
+  <style>
+    body { margin: 0; padding: 2vw; color: #172135; font: 17px/1.55 Arial, sans-serif; }
+    main { max-width: 950px; margin: auto; padding: 24px 3vw; background: rgba(255,255,255,0.93); }
+    nav, h1, footer, .center { text-align: center; }
+    nav { line-height: 2; }
+    nav a { white-space: nowrap; }
+    a { color: navy; }
+    a:hover, a:focus { color: #932818; }
+    h1, h2 { font-family: Georgia, serif; }
+    h1 { color: darkslategray; font-size: clamp(24px, 4vw, 34px); }
+    h2 { color: navy; font-size: 23px; }
+    img, iframe { max-width: 100%; vertical-align: middle; }
+    iframe { display: block; border: 0; margin: 16px auto; }
+    li { margin-bottom: 6px; }
+    hr { margin: 28px auto 12px; border: 0; height: 1px; background: green; }
+    footer { line-height: 1.4; }
+    p { hyphens: auto; }
+  </style>
 </head>
 <body bgcolor="Silver" background="FFFF.jpg" style="background-size:cover;background-position:center;background-attachment:fixed">
 <main>
-<nav style="font-family:Arial,sans-serif;color:darkslategrey">Главная | <a href="Info.html">Общая информация</a> | <a href="History.html">История</a> | <a href="Disc.html">Дискография</a> | <a href="Film.html">Фильмография</a> | <a href="Links.html">Источники</a> | <a href="Shop.html">Заказать</a> | <a href="Contact.html">Контакты</a></nav>
-<h1>Добро пожаловать на сайт группы The Beatles</h1>
-<center><img src="hhh.jpg" width="600" alt="The Beatles"></center>
-<p>Здесь собраны история ливерпульской четвёрки, сведения об участниках группы, дискография и фильмография The Beatles.</p>
-<p>Учебный сайт создан в рамках курса «Электронный бизнес и Интернет-технологии».</p>
-<footer>© Медведев А.М. ЭФЦ331-1, 2026</footer>
-</main></body></html>
+  <nav style="font-family: Arial, sans-serif; color: darkslategray">
+      Главная |
+      <a href="Info.html">Общая информация</a> |
+      <a href="History.html">История</a> |
+      <a href="Disc.html">Дискография</a> |
+      <a href="Film.html">Фильмография</a> |
+      <a href="Links.html">Источники</a> |
+      <a href="Shop.html">Заказать</a> |
+      <a href="Contact.html">Контакты</a>
+  </nav>
+
+  <h1 align="center"><em>Добро пожаловать на сайт,<br>посвященный легендарной группе "The Beatles"</em></h1>
+  <div class="center">
+    <img src="hhh.jpg" width="50%" alt="Группа The Beatles">
+  </div>
+  <p align="justify">Об этой группе написано столько, что вряд ли нам удалось бы добавить что-либо новое.
+  На нашем сайте вы найдете <em>историю создания группы, биографии участников, дискографию и фильмографию группы</em>.
+  Мы предлагаем вашему вниманию только <em>достоверную</em> информацию.</p>
+  <p align="justify"><em>Это учебный сайт демонстрационного содержания. Его цель — отработка технологии
+  разметки гипертекстовых документов с помощью языка HTML.</em> Более полную информацию о группе The Beatles
+  вы найдете на других сайтах. Приносим свои извинения.</p>
+  <hr align="center" width="50%" size="1" color="green">
+  <footer>
+    <font face="Arial" size="1">&copy; Все права защищены. А. М. Медведев, ЭФЦ331-1, 2026 г.</font>
+  </footer>
+</main>
+</body>
+</html>
